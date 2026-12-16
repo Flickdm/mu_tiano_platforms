@@ -633,7 +633,6 @@
 
   gArmPlatformTokenSpaceGuid.PcdCPUCoresStackBase|0x4007c000
   gArmPlatformTokenSpaceGuid.PcdCPUCorePrimaryStackSize|0x8000
-  gEfiMdeModulePkgTokenSpaceGuid.PcdMaxVariableSize|0x2000
   # Reserve hardware-error storage for the enabled WHEA reporting service.
   gEfiMdeModulePkgTokenSpaceGuid.PcdHwErrStorageSize|0x1000
   gEfiSecurityPkgTokenSpaceGuid.PcdUserPhysicalPresence|FALSE

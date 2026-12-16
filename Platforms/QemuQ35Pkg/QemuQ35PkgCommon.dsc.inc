@@ -608,8 +608,7 @@
   gEfiMdeModulePkgTokenSpaceGuid.PcdStatusCodeMemorySize|1
   gEfiMdeModulePkgTokenSpaceGuid.PcdResetOnMemoryTypeInformationChange|TRUE
   gEfiMdePkgTokenSpaceGuid.PcdMaximumGuidedExtractHandler|0x10
-  gEfiMdeModulePkgTokenSpaceGuid.PcdMaxVariableSize|0x8400
-  # Include MM transport headers beyond the 64 KiB authenticated-variable limit.
+  # Include MM transport headers beyond the shared 64 KiB variable limit.
   gMmSupervisorPkgTokenSpaceGuid.PcdUserCommBufferPages|0x11
   gEfiMdeModulePkgTokenSpaceGuid.PcdHwErrStorageSize|0x1000
   gPcBdsPkgTokenSpaceGuid.PcdEnableMemMapOutput|0x1
